@@ -1,6 +1,6 @@
 {
   "name": "mock-payment-gateway",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local Razorpay and Paytm stub that creates orders, simulates payments and fires signed webhooks, for testing without sandbox keys.",
   "license": "MIT",
   "type": "module",
