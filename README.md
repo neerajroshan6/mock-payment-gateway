@@ -81,6 +81,14 @@ await gw.close();
 
 Refunds, settlements, payouts, Razorpay subscriptions and payment links, Paytm refunds and the Paytm JS Checkout UI. The canned payer data (`payer@example.com`, `+919999999999`) is synthetic.
 
+## Releasing
+
+Releases run from GitHub Actions with [changesets](https://github.com/changesets/changesets) and npm trusted publishing. Nobody publishes from a laptop, and there is no npm token in the repo.
+
+1. With your change, run `npx changeset`, pick patch, minor or major, describe the change, and commit the generated file.
+2. On push to `main`, the Release workflow opens or updates a "chore: version packages" PR with the version bump and CHANGELOG entry.
+3. Merging that PR publishes to npm with provenance and creates a GitHub release.
+
 ## License
 
 MIT

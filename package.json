@@ -32,9 +32,13 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "start": "node dist/cli.js",
-    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "changeset": "changeset",
+    "version-packages": "changeset version && npm install --package-lock-only --no-audit --no-fund",
+    "release": "changeset publish"
   },
   "devDependencies": {
+    "@changesets/cli": "2.29.4",
     "@types/node": "^18.19.130",
     "tsup": "^8.0.0",
     "typescript": "^5.4.0",
@@ -60,5 +64,8 @@
   "bugs": {
     "url": "https://github.com/neerajroshan6/mock-payment-gateway/issues"
   },
-  "author": "neerajroshan6"
+  "author": "neerajroshan6",
+  "overrides": {
+    "human-id": "4.1.3"
+  }
 }
