@@ -51,5 +51,14 @@
   ],
   "bin": {
     "mock-gateway": "./dist/cli.js"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neerajroshan6/mock-payment-gateway.git"
+  },
+  "homepage": "https://github.com/neerajroshan6/mock-payment-gateway#readme",
+  "bugs": {
+    "url": "https://github.com/neerajroshan6/mock-payment-gateway/issues"
+  },
+  "author": "neerajroshan6"
 }
