@@ -1,6 +1,6 @@
 # mock-payment-gateway
 
-[![npm](https://img.shields.io/npm/v/mock-payment-gateway)](https://www.npmjs.com/package/mock-payment-gateway) [![license](https://img.shields.io/npm/l/mock-payment-gateway)](https://github.com/neerajroshan6/mock-payment-gateway/blob/main/LICENSE) [![node](https://img.shields.io/node/v/mock-payment-gateway)](https://www.npmjs.com/package/mock-payment-gateway) [![GitHub](https://img.shields.io/badge/GitHub-neerajroshan6%2Fmock--payment--gateway-181717?logo=github)](https://github.com/neerajroshan6/mock-payment-gateway)
+[![CI](https://github.com/neerajroshan6/mock-payment-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/neerajroshan6/mock-payment-gateway/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/mock-payment-gateway)](https://www.npmjs.com/package/mock-payment-gateway) [![license](https://img.shields.io/npm/l/mock-payment-gateway)](https://github.com/neerajroshan6/mock-payment-gateway/blob/main/LICENSE) [![node](https://img.shields.io/node/v/mock-payment-gateway)](https://www.npmjs.com/package/mock-payment-gateway) [![GitHub](https://img.shields.io/badge/GitHub-neerajroshan6%2Fmock--payment--gateway-181717?logo=github)](https://github.com/neerajroshan6/mock-payment-gateway)
 
 A local stand-in for Razorpay and Paytm. It creates orders, simulates payments that succeed, fail or stay pending, and fires correctly signed webhooks at your app, so you can test end to end with no sandbox keys and no network. It has no runtime dependencies.
 
